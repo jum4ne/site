@@ -1,0 +1,37 @@
+/* Контейнер карточек в Zero Block */
+##rec1221074236 .t-store__cards {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+}
+
+/* Карточка товара — 6 в ряд на десктопе */
+##rec1221074236 .t-store__card {
+    flex: 0 0 calc(16.66% - 20px) !important;
+    max-width: calc(16.66% - 20px) !important;
+    margin: 10px !important;
+}
+
+/* 4 в ряд на средних */
+@media screen and (max-width: 1200px) {
+    ##rec1221074236 .t-store__card {
+        flex: 0 0 calc(25% - 20px) !important;
+        max-width: calc(25% - 20px) !important;
+    }
+}
+
+/* 3 в ряд на планшетах */
+@media screen and (max-width: 900px) {
+    ##rec1221074236 .t-store__card {
+        flex: 0 0 calc(33.33% - 20px) !important;
+        max-width: calc(33.33% - 20px) !important;
+    }
+}
+
+/* 2 в ряд на телефоне */
+@media screen and (max-width: 640px) {
+    ##rec1221074236 .t-store__card {
+        flex: 0 0 calc(50% - 20px) !important;
+        max-width: calc(50% - 20px) !important;
+    }
+}
