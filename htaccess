@@ -1,0 +1,111 @@
+ErrorDocument 403 /page81229486.html
+ErrorDocument 404 /page81229486.html
+
+DirectoryIndex page72115197.html
+
+RewriteEngine On
+
+RewriteCond %{HTTP:X-Forwarded-Proto} =http
+RewriteRule ^(.*)$ https://xn----7sbbrbf0aecmlcib1a5af7b8dxcgx\.xn--p1ai/$1 [R=301,L]
+
+RewriteCond %{HTTP:X-Forwarded-Proto} =https
+RewriteCond %{HTTP_HOST} ^www\.xn----7sbbrbf0aecmlcib1a5af7b8dxcgx.xn--p1ai [NC]
+RewriteRule ^(.*)$ https://xn----7sbbrbf0aecmlcib1a5af7b8dxcgx\.xn--p1ai/$1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^raspredelitelnye_korobki_vse$ page72148697.html [NC]
+RewriteRule ^raspredelitelnye_korobki_vse/$ page72148697.html [NC]
+
+RewriteRule ^nestandartnye_korpusa$ page72148713.html [NC]
+RewriteRule ^nestandartnye_korpusa/$ page72148713.html [NC]
+
+RewriteRule ^nastennye_raspredelitelnye_shkafy$ page72148727.html [NC]
+RewriteRule ^nastennye_raspredelitelnye_shkafy/$ page72148727.html [NC]
+
+RewriteRule ^napolnye_raspredelitelnye_shkafy$ page72148733.html [NC]
+RewriteRule ^napolnye_raspredelitelnye_shkafy/$ page72148733.html [NC]
+
+RewriteRule ^header$ page72707919.html [NC]
+RewriteRule ^header/$ page72707919.html [NC]
+
+RewriteRule ^pool$ page72709951.html [NC]
+RewriteRule ^pool/$ page72709951.html [NC]
+
+RewriteRule ^rekvizity$ page72829699.html [NC]
+RewriteRule ^rekvizity/$ page72829699.html [NC]
+
+RewriteRule ^dostavka$ page72829755.html [NC]
+RewriteRule ^dostavka/$ page72829755.html [NC]
+
+RewriteRule ^kontakty$ page72829803.html [NC]
+RewriteRule ^kontakty/$ page72829803.html [NC]
+
+RewriteRule ^bss-box-iz-nerjaveuschey-stali$ page73046311.html [NC]
+RewriteRule ^bss-box-iz-nerjaveuschey-stali/$ page73046311.html [NC]
+
+RewriteRule ^cde-box-iz-nerjaveyki$ page73046333.html [NC]
+RewriteRule ^cde-box-iz-nerjaveyki/$ page73046333.html [NC]
+
+RewriteRule ^bss-l-klemm-box$ page73046339.html [NC]
+RewriteRule ^bss-l-klemm-box/$ page73046339.html [NC]
+
+RewriteRule ^cs-kompaktnye$ page73046405.html [NC]
+RewriteRule ^cs-kompaktnye/$ page73046405.html [NC]
+
+RewriteRule ^csv-s-obzornoy-dvery$ page73046413.html [NC]
+RewriteRule ^csv-s-obzornoy-dvery/$ page73046413.html [NC]
+
+RewriteRule ^shu-dd-dvuhdvernye$ page73046427.html [NC]
+RewriteRule ^shu-dd-dvuhdvernye/$ page73046427.html [NC]
+
+RewriteRule ^kompaktnye-ae$ page73046433.html [NC]
+RewriteRule ^kompaktnye-ae/$ page73046433.html [NC]
+
+RewriteRule ^dsd-dvuhdvernye$ page73046453.html [NC]
+RewriteRule ^dsd-dvuhdvernye/$ page73046453.html [NC]
+
+RewriteRule ^dss-shkafy$ page73046459.html [NC]
+RewriteRule ^dss-shkafy/$ page73046459.html [NC]
+
+RewriteRule ^spv-obzornye$ page73046465.html [NC]
+RewriteRule ^spv-obzornye/$ page73046465.html [NC]
+
+RewriteRule ^nestandartnye_raspredelitelnye_korobki$ page74816876.html [NC]
+RewriteRule ^nestandartnye_raspredelitelnye_korobki/$ page74816876.html [NC]
+
+RewriteRule ^nestandartnye_signalnye_shkafchiki$ page74819376.html [NC]
+RewriteRule ^nestandartnye_signalnye_shkafchiki/$ page74819376.html [NC]
+
+RewriteRule ^nestandartnye_kompaktnye_shkafy$ page74819666.html [NC]
+RewriteRule ^nestandartnye_kompaktnye_shkafy/$ page74819666.html [NC]
+
+RewriteRule ^nestandartnye_napolnye_korpusa$ page74820596.html [NC]
+RewriteRule ^nestandartnye_napolnye_korpusa/$ page74820596.html [NC]
+
+RewriteRule ^nestandartnye_termoshkafy$ page74821096.html [NC]
+RewriteRule ^nestandartnye_termoshkafy/$ page74821096.html [NC]
+
+RewriteRule ^nestandartnye_korpusa_iz_nerzhaveyushchey_stali$ page75370916.html [NC]
+RewriteRule ^nestandartnye_korpusa_iz_nerzhaveyushchey_stali/$ page75370916.html [NC]
+
+RewriteRule ^oplata$ page76898276.html [NC]
+RewriteRule ^oplata/$ page76898276.html [NC]
+
+RewriteRule ^privacy-policy$ page76898806.html [NC]
+RewriteRule ^privacy-policy/$ page76898806.html [NC]
+
+RewriteRule ^politika-v-otnoshenii-obrabotki-personalnyh-dannyh$ page76899316.html [NC]
+RewriteRule ^politika-v-otnoshenii-obrabotki-personalnyh-dannyh/$ page76899316.html [NC]
+
+RewriteRule ^error404$ page81229486.html [NC]
+RewriteRule ^error404/$ page81229486.html [NC]
+
+RewriteRule ^my_favicon$ page81749326.html [NC]
+RewriteRule ^my_favicon/$ page81749326.html [NC]
+
+RewriteRule ^3d_model$ page89046796.html [NC]
+RewriteRule ^3d_model/$ page89046796.html [NC]
+
+
